@@ -20,7 +20,7 @@ workflows:
     publishing:
       email:
         recipients:
-          - your@email.com        # ← Change this to your email
+          - mhdrasilcm@gmail.com        # ← Change this to your email
         notify:
           success: true
           failure: true
