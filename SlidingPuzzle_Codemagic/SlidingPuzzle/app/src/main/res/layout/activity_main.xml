@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0F0E17"
+    android:padding="24dp">
+
+    <ImageButton
+        android:id="@+id/btnSound"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="end"
+        android:layout_alignParentEnd="true"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_lock_silent_mode_off"
+        android:tint="#AAAAAA"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SLIDE\nPUZZLE"
+        android:textSize="52sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFE"
+        android:gravity="center"
+        android:letterSpacing="0.15"
+        android:lineSpacingMultiplier="0.9"
+        android:layout_marginBottom="8dp"/>
+
+    <View
+        android:layout_width="80dp"
+        android:layout_height="4dp"
+        android:background="#FF8906"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Easy -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:layout_marginBottom="16dp">
+        <Button
+            android:id="@+id/btnEasy"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🟢  EASY  (3×3)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#00B894"
+            android:textColor="#FFFFFE"
+            android:cornerRadius="16dp"/>
+        <TextView
+            android:id="@+id/tvBestEasy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#888888"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- Medium -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:layout_marginBottom="16dp">
+        <Button
+            android:id="@+id/btnMedium"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🟡  MEDIUM  (4×4)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FDCB6E"
+            android:textColor="#2D3436"
+            android:cornerRadius="16dp"/>
+        <TextView
+            android:id="@+id/tvBestMedium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#888888"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- Hard -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:layout_marginBottom="32dp">
+        <Button
+            android:id="@+id/btnHard"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🔴  HARD  (5×5)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#E17055"
+            android:textColor="#FFFFFE"
+            android:cornerRadius="16dp"/>
+        <TextView
+            android:id="@+id/tvBestHard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#888888"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnLeaderboard"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="🏆  LEADERBOARD"
+        android:textSize="16sp"
+        android:backgroundTint="#2D3436"
+        android:textColor="#FFFFFE"
+        android:cornerRadius="16dp"/>
+
+</LinearLayout>
